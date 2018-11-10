@@ -23,4 +23,5 @@ Main Targets 3
 
 * controlling view Components should be Done  using call_back and handled inside view or i could pass context of view
 and handle it remotely 😭 
+update 11/10  (fix❤)->using data binding i manged to set all logic inside  Obj extends Base Observable and control all aspect of view 
  
